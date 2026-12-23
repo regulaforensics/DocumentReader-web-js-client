@@ -9,7 +9,15 @@ import {
 
 const apiBasePath = process.env.API_BASE_PATH || 'https://api.regulaforensics.com';
 
-const api = new DocumentReaderApi({ basePath: apiBasePath });
+const api = new DocumentReaderApi({
+    basePath: apiBasePath,
+    // set headers
+    // baseOptions: {
+    //     headers: {
+    //         'Header': 'value',
+    //     },
+    // },
+});
 
 const serverInfo = await api.health();
 
